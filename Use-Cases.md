@@ -14,7 +14,7 @@ As an owner of equipment, I want to view one of my pieces of equipment, its desc
 As an owner of equipment, I want to edit a piece of equipment in my list of owned equipment
 
 ###**US 01.05.01 ** 
-As an owner of equipment, I want to delete a piece of equipment from my list of equipment
+As an owner of equipment, I want to delete a piece of equipment from my list of owned equipment
 
 ##Status 
 ###**US 02.01.01 **
