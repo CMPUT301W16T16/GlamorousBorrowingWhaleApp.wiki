@@ -18,13 +18,17 @@
 * _My Profile_ button → **Profile**
 
 **Borrow**
-* _Select a Sport_ button → opens dialogue to select a sport →
-* _Select type of equipment_ button → opens dialogue to select a sport →
+* _Select a Sport_ button → opens dialogue to select a sport → **Sport**
 
+**Sport**
+* _Show All_ button → show a list of all items under given sport
+* _Head_ button → show a list of all head items under given sport
+* _Body_ button → show a list of all body items under given sport
+* _Legs & Arms_ button → show a list of all legs&arms items under given sport
+* _Accessories/Balls_ button → show a list of all accessories/balls items under given sport
 
-- view all of the equipment in that category
-- sort by cost to rent, distance to you
-- when select an item goto 'item' page
+* sort by cost to rent, distance to you
+* when select an item → **Item** page
 
 **Rent**
 
