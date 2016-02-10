@@ -1,5 +1,7 @@
 **Bold** - a page
+
 _Italics_ - something you can do on the page 
+
 Normal - Information displayed on the page
 
 
