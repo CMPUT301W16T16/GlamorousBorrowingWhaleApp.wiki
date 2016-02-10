@@ -10,24 +10,24 @@
 **Log In/First Page**
 * Display Logo/name of the app/ super brief description
 * _Enter Username_, _Enter Password_
-* _Login button_ -> if login successful, go to **Home Page**
+* _Login button_ → if login successful, go to **Home Page**
 
 **Home Page**
-- settings in the header
-- 'I want to borrow' button
-- 'I want to rent out' button
-- 'my profile' button
+* _I want to borrow_ button → **Borrow**
+* _I want to rent out_ button → **Rent**
+* _My Profile_ button → **Profile**
 
-'I want to borrow' page
-	- select a sport
-		- select type of equipment (clothing, balls, 							peripherals)
+**Borrow**
+* _Select a Sport_ button → opens dialogue to select a sport →
+* _Select type of equipment_ button → opens dialogue to select a sport →
+
+
 - view all of the equipment in that category
 - sort by cost to rent, distance to you
 - when select an item goto 'item' page
 
-'item' page
-	
+**Rent**
 
-'I want to rent out' page
+**Profile**
 
-'my profile' page
+**Selected Item**
