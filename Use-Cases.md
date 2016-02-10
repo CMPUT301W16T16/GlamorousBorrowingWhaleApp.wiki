@@ -2,7 +2,7 @@
 
 ##Pieces of Equipment
 ###**US 01.01.01 **
-As an owner of equipment, I want to add a piece of equipment into my things, each denoted with a clear, suitable description.
+As an owner of equipment, I want to add a piece of equipment into my list of owned equipment, each denoted with a clear, suitable description.
 
 ###**US 01.02.01 ** 
 As an owner of equipment, I want to view a list of all my pieces of equipment, and their descriptions and statuses.
