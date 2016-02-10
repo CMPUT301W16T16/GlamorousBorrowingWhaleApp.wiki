@@ -6,3 +6,6 @@
 
 
 **Information Sources:**
+
+**Competitive Products**
+* https://www.spinlister.com/ 
