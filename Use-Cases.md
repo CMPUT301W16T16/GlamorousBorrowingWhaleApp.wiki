@@ -74,19 +74,19 @@ As an owner of equipment, I want to set a borrowed piece of equipment to be avai
 ###**US 08.01.01 ** 
 As an owner of equipment, I want to define new pieces of equipment while offline, and push the additions once I get connectivity.
 
-**Things**
-*US 01.01.01 - As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.*
-Use Case Name: AddItem
-Participating Actors: Equipment Manager
-Goal: Equipment Manager adds equipment to the list of their equipment, accompanied with a clear and suitable description
-Trigger: Equipment Manager chooses the Add button
-Precondition: Equipment Manager knows the information about the equipment they’re going to add
-Postcondition: On success, a new piece of equipment is added to Equipment Manager’s inventory
+**Things**  
+*US 01.01.01 - As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.*  
+Use Case Name: AddItem  
+Participating Actors: Equipment Manager  
+Goal: Equipment Manager adds equipment to the list of their equipment, accompanied with a clear and suitable description  
+Trigger: Equipment Manager chooses the Add button  
+Precondition: Equipment Manager knows the information about the equipment they’re going to add  
+Postcondition: On success, a new piece of equipment is added to Equipment Manager’s inventory  
 Basic Flow: 1. System prompts Equipment Manager to fill in information about the equipment they’re adding (sport, item, status, and the item description)
 	2. Equipment Manager fills in information
 	3. Equipment Manager presses “Save” button
-	4. System returns Equipment Manager to their account page with the new piece of equipment added to the list of Equipment Manager’s equipment
-*US 01.02.01 - As an owner, I want to view a list of all my things, and their descriptions and statuses.*
+	4. System returns Equipment Manager to their account page with the new piece of equipment added to the list of Equipment Manager’s equipment  
+*US 01.02.01 - As an owner, I want to view a list of all my things, and their descriptions and statuses.*  
 Use Case Name: ViewList
 Participating Actors: Equipment Manager
 Goal: Equipment Manager sees the list of all their equipment along with descriptions and statuses
