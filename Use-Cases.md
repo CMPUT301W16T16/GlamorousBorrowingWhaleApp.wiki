@@ -86,6 +86,7 @@ Basic Flow: 1. System prompts Equipment Manager to fill in information about the
 	2. Equipment Manager fills in information
 	3. Equipment Manager presses “Save” button
 	4. System returns Equipment Manager to their account page with the new piece of equipment added to the list of Equipment Manager’s equipment  
+
 *US 01.02.01 - As an owner, I want to view a list of all my things, and their descriptions and statuses.*  
 Use Case Name: ViewList  
 Participating Actors: Equipment Manager  
@@ -94,6 +95,7 @@ Trigger: Equipment Manager chooses the View Account option
 Precondition:  
 Postcondition: On success, Equipment Manager’s equipment information is displayed  
 Basic Flow: 1. System displays Equipment Manager’s equipment information, each with the status of either available, bidded or borrowed, and their description  
+
 *US 01.03.01 - As an owner, I want to view one of my things, its description and status.*  
 Use Case Name: ViewOneItem  
 Participating Actors: Equipment Manager  
@@ -102,6 +104,7 @@ Trigger: Equipment Manager chooses an item from the ViewList page
 Precondition:  
 Postcondition: On success, the items information is displayed  
 Basic Flow: 1. System displays Equipment Manager’s item information, with the status of either “Bidding” or “Borrowing” and its description  
+
 *US 01.04.01 - As an owner, I want to edit a thing in my things.*  
 Use Case Name: EditItem  
 Participating Actors: Equipment Manager  
@@ -113,6 +116,7 @@ Basic Flow: 1. System prompts Equipment Manager to edit the information about th
 	2. Equipment Manager changes some information  
 	3. Equipment Manager presses “Save” button  
 	4. System returns Equipment Manager to the items ViewOneItem page with the edits visible  
+
 *US 01.05.01 - As an owner, I want to delete a thing from my things.*  
 Use Case Name: DeleteItem  
 Participating Actors: Equipment Manager  
