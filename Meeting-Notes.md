@@ -26,7 +26,7 @@ time is subjective, as are the topics.  Guideline only.
 4 Glossary & Information Sources = 10 mins  
    Define.  
 5 Roundtable = 10 mins  
-   As-at. 
+   As-at.  
 6 Initial planning for project part 3 = 15 mins  
    Discuss how to delegate and communicate during reading week  
 
