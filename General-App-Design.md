@@ -14,13 +14,13 @@
 
 **Home Page**
 * _I want to borrow_ button → **Borrow**
-* _I want to rent out_ button → **Rent**
+* _I want to rent out_ button → **RentOut**
 * _My Profile_ button → **Profile**
 
 **Borrow**
 * _Select a Sport_ button → opens dialogue to select a sport → **Sport**
 
-**Sport**
+**Sport_Borrow**
 * _Show All_ button → show a list of all items under given sport
 * _Head_ button → show a list of all head items under given sport
 * _Body_ button → show a list of all body items under given sport
@@ -30,8 +30,17 @@
 * sort by cost to rent, distance to you
 * when select an item → **Item** page
 
-**Rent**
 
+**Sport_Rent**
+* _Show All_ button → Create Rental
+* _Head_ button → Create Rental
+* _Body_ button → Create Rental
+* _Legs & Arms_ button → Create Rental
+* _Accessories/Balls_ button → Create Rental
+
+
+**RentOut**
+* _Select a Sport_ button → opens dialogue to select a sport → **Sport**
 **Profile**
 * Name, picture for the user?
 * _Pending bids_ button → (to show a user what bids people have made on their items) → accept or decline
