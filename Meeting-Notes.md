@@ -11,6 +11,7 @@ Meeting time - 5:00pm
 Location - ETLC lab location  
 Present: GBW app core team  
 Regrets in advance: none  
+time is subjective, as are the topics.  Guideline only.  
   
 0 Revisions to Agenda, Grace = 5 mins  
 0.1 "Roundtable" Updates = 5 mins  
