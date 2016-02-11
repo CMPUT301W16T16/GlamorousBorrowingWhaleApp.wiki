@@ -103,7 +103,7 @@ Goal: Equipment Manager sees one individual item, along with its description and
 Trigger: Equipment Manager chooses an item from the ViewList page  
 Precondition:  
 Postcondition: On success, the items information is displayed  
-Basic Flow: 1. System displays Equipment Manager’s item information, with the status of either “Bidding” or “Borrowing” and its description  
+Basic Flow: 1. System displays Equipment Manager’s item information, with the status of either available, bidded or borrowed and its description  
 
 *US 01.04.01 - As an owner, I want to edit a thing in my things.*  
 Use Case Name: EditItem  
@@ -136,7 +136,7 @@ Trigger: “Save” button clicked in AddItem or EditItem
 Precondition: EquipmentManager knows what status they’re giving an item  
 Postcondition: And item is saved with a corresponding status which will determine if it’s shown on the search page or not  
 Basic Flow: 1. When the save button is pressed, take the status of an item and save it in a file  
-	2. Update some boolean value (isAvailable ?) which will determine if it’s show in the search page or not  
+	2. Update some boolean value (isAvailable ?) which will determine if it’s shown in the search page or not  
 
 **User profile**  
 *US 03.01.01 - As a user, I want a profile with a unique username and my contact information.*  
@@ -262,3 +262,52 @@ Postcondition: Bid is declined and item is set to available, bidder is notified 
 Basic Flow: 1. System sets the item to available  
 	2. System notifies bidder that the bid has been declined  
 	3. System returns Owner to their ViewBiddedItems page  
+
+**Borrowing**
+*US 06.01.01 - As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.*
+Use Case Name: ViewBorrowersBorrows  
+Participating Actors:Borrower  
+Goal: View a list of things that the borrower is borrowing, each with a description and owners username  
+Trigger: Borrower chooses “View things I’m borrowing” on their profile page  
+Precondition:  
+Postcondition: Borrower knows what things they’re borrowing  
+Basic Flow: 1. System displays a list of things listed as borrowing with the Borrowers username listed as the borrower  
+
+*US 06.02.01 - As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.*
+Use Case Name: ViewOwnersBorrows  
+Participating Actors:Owner  
+Goal: View a list of owners equipment that is being borrowed, each with a description and borrowers username  
+Trigger:Owner chooses “View things being borrowed” on their profile page  
+Precondition:  
+Postcondition: Owner knows what of their equipment is being borrowed  
+Basic Flow: 1. System displays a list of things listed as borrowing with the Owner’s username listed as the owner
+Returning  
+
+*US 07.01.01 - As an owner, I want to set a borrowed thing to be available when it is returned.*
+Use Case Name: SetToAvailable  
+Participating Actors: Owner  
+Goal: Set a borrowed piece of equipment to available when it is returned  
+Trigger: Owner chooses “Set to available” on the ViewOwnersBorrows page 
+Precondition: Owner knows what item to set to available  
+Postcondition: Borrowed item is set to available and will show up in the bid page  
+Basic Flow: 1. Owner selects some equipment on the ViewOwnersBorrows page  
+	2. System prompts Owner to set the equipment as available  
+	3. Owner sets item to available  
+	4. System sets boolean value isAvailable to True 
+	5. System returns Owner to ViewOwnersBorrows page  
+
+**Offline behavior**
+*US 08.01.01 - As an owner, I want to define new things while offline, and push the additions once I get connectivity.
+Use Case Name: OfflineAdditions*
+Participating Actors: Owner  
+Goal: List a new piece of equipment while offline and choose “Push additions” to add it to the list of equipment when online again  
+Trigger: Owner chooses “Push additions” on their main page  
+Precondition: Owner knows what equipment they’re going to add  
+Postcondition: Owner has new equipment added to their profile, defined while they were offline  
+Basic Flow: 1.[Offline] System prompts Owner to add a new item while offline  
+	2. [Offline] Owner adds a new item, describing the sport, description and status of the piece of equipment  
+	3. [Offline] Owner chooses “Save” button  
+	4. [Offline] System saves the item offline  
+	5. [Online] System prompts user to push the new addition  
+	6. [Online] Owner selects “Push additions"
+	7. [Online] System adds the new equipment to the list of the owners items  
