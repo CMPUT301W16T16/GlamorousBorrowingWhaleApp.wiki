@@ -6,4 +6,32 @@
 3. Add link to Google stuff (Erin)
 4. Part 4:login and user information
 
+**Thursday, February 11th**
+Meeting time - 5:00pm
+Location - ETLC lab location
+Present: GBW app core team
+Regrets in advance: none
 
+0 Revisions to Agenda, Grace = 5 mins
+0.1 "Roundtable" Updates = 5 mins
+(Below following Assignment Deliverables)
+1 Requirements Specification = 20 mins
+   Format of use cases (on github), actors involved, tests to be done + documentation for the tests
+   Define main objects to fulfill the requirements.  Non-functional and functional requirements? (*https://en.wikipedia.org/wiki/Functional_requirement*)
+2 UI Interface & Mockup = 20 mins
+   Presenting of UI interfaces, discussion, decision. Tool to use for UI (FluidUI), storyboard(PowerPoint?).
+3 Release Planning = 20 mins
+   Review spreadsheet.
+4 Glossary & Information Sources = 10 mins
+   Define.
+5 Roundtable = 10 mins
+   As-at.
+
+Minutes:
+0
+0.1
+1
+2
+3
+4
+5
