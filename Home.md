@@ -1,4 +1,4 @@
-![](http://i.imgur.com/Sv5qrlt.png))
+![](http://i.imgur.com/Sv5qrlt.png)
 
 
 Welcome to the GlamorousBorrowingWhaleApp wiki!  
