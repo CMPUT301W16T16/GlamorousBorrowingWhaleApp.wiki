@@ -17,6 +17,14 @@
 * _I want to rent out_ button → **RentOut**
 * _My Profile_ button → **Profile**
 
+**Profile**
+* Name, picture for the user?
+* _Pending bids_ button → (to show a user what bids people have made on their items) → accept or decline
+* _Things I am borrowing_ → opens selectable list of items
+* _Things I am renting out_ button → opens selectable list of items
+
+***
+
 **Borrow**
 * _Select a Sport_ button → opens dialogue to select a sport → **Sport**
 
@@ -30,6 +38,7 @@
 * sort by cost to rent, distance to you
 * when select an item → **Item** page
 
+***
 
 **Sport_Rent**
 * _Show All_ button → Create Rental
@@ -38,14 +47,10 @@
 * _Legs & Arms_ button → Create Rental
 * _Accessories/Balls_ button → Create Rental
 
-
 **RentOut**
 * _Select a Sport_ button → opens dialogue to select a sport → **Sport**
-**Profile**
-* Name, picture for the user?
-* _Pending bids_ button → (to show a user what bids people have made on their items) → accept or decline
-* _Things I am borrowing_ → opens selectable list of items
-* _Things I am renting out_ button → opens selectable list of items
+
+***
 
 **Item**
 * Picture of the item, name and short description, status
