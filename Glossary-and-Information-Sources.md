@@ -9,3 +9,4 @@
 
 **Competitive Products**
 * https://www.spinlister.com/ 
+* https://www.couchsurfing.com/ (vaguely)
