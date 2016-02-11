@@ -33,5 +33,12 @@
 **Rent**
 
 **Profile**
+* Name, picture for the user?
+* _Pending bids_ button → (to show a user what bids people have made on their items) → accept or decline
+* _Things I am borrowing_ → opens selectable list of items
+* _Things I am renting out_ button → opens selectable list of items
 
 **Item**
+* Picture of the item, name and short description, status
+* Minimum bid
+* _I want to bid_ Button → opens a dialogue for making a bid (how much)
