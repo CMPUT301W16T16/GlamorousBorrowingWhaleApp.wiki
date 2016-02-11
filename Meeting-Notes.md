@@ -17,7 +17,7 @@ Regrets in advance: none
 (Below following Assignment Deliverables)  
 1 Requirements Specification = 20 mins  
    Format of use cases (on github), actors involved, tests to be done + documentation for the tests
-   Define main objects to fulfill the requirements.  Non-functional and functional requirements?   (*https://en.wikipedia.org/wiki/Functional_requirement*)
+   Define main objects to fulfill the requirements.  Non-functional and functional requirements?   (*https://en.wikipedia.org/wiki/Functional_requirement*)  
 2 UI Interface & Mockup = 20 mins  
    Presenting of UI interfaces, discussion, decision. Tool to use for UI (FluidUI), storyboard(PowerPoint?).  
 3 Release Planning = 20 mins  
