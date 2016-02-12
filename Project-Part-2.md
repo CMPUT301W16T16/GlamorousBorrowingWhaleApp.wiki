@@ -9,6 +9,8 @@ Requirements
 
 **2. User Interface Mockup and Storyboard:**
 
+UI mockup & Storyboard can be found on page: _0.5 Diagrams (UI mockup and Storyboard)_
+
 ***
 
 **3. Release Planning:**
