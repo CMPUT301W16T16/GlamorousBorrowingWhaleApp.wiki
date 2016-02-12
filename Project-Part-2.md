@@ -5,7 +5,7 @@ Requirements
 
 **1. Requirements Specification:**
 
-Use cases can be found in the Use Cases wiki page    
+Use cases: see page "0.7 Use Cases"   
 Test cases can be found in ApplicationTest.java in the app source files
 
 ***
