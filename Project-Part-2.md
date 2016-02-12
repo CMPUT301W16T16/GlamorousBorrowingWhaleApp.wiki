@@ -15,6 +15,8 @@ UI mockup & Storyboard can be found on page: _0.5 Diagrams (UI mockup and Storyb
 
 **3. Release Planning:**
 
+See page "Release Plan"   
+
 ***
 
 **4. Glossary and Information Sources:**
