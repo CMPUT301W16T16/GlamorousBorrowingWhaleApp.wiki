@@ -17,7 +17,7 @@
 *Home*: the central page of the app where your personal profile information resides as well as options for navigating around the application.  
 
 
-**Information Sources:**
+**Information Sources:**  
 (http://developer.android.com/index.html): for android programming knowledge and general know-how for the android operating system.  Straight from Google, this site contains most if not all of the official information on android and its related systems.  
 
 (https://help.github.com/): github is a collaboration and version control tool used by software developers.  This site has help information on the functionality and how-to for github itself.  
