@@ -77,6 +77,7 @@ Basic Flow: 1. System prompts user to input a username and contact information (
 	5. If the username is not in use, system prompts user to save their information  
 	6. User saves their information  
         7. System sends user to the Home page  
+
 *US 03.02.01 - As a user, I want to edit the contact information in my profile.*  
 Use Case Name: EditUserContactInfo  
 Participating Actors: User  
@@ -88,6 +89,7 @@ Basic Flow: 1. System prompts user to input new contact information (email addre
 	2. User enters new contact information  
 	3. User presses “Save” button  
 	4. System returns user to their profile page  
+
 *US 03.03.01 - As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.*  
 Use Case Name: ShowContactInfo  
 Participating Actors: User  
