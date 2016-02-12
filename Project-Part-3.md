@@ -1,4 +1,3 @@
-Addressing Feedback:
-Address any TA feedback on the previous project part.
+**1. Addressing Feedback:**
 
 **2.Object-Oriented Analysis and Design:**
