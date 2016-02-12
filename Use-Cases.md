@@ -100,7 +100,7 @@ Postcondition:
 Basic Flow: 1. System displays a user profile complete with username and contact information (email address, phone etc) in a popup (user exits this page by pressing anywhere outside the popup)  
 
 **Searching**  
-*US 04.01.01 - As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.*
+*US 04.01.01 - As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.*  
 Use Case Name: SearchEquipmentKeywords  
 Participating Actors: Borrower   
 Goal: Borrower searches for equipment with a set of keywords from all equipment not currently being borrowed  
@@ -111,7 +111,7 @@ Basic Flow: 1. System prompts Borrower to enter keywords
 	2. Borrower enters any number of comma-separated keywords  
 	3. System selects any equipment with any of the search terms from the saved file and displays them in SearchUnborrowedEquipment  
 
-*US 04.02.01 - As a borrower, I want search results to show each thing not currently borrowed with its description, owner username and status.*
+*US 04.02.01 - As a borrower, I want search results to show each thing not currently borrowed with its description, owner username and status.*  
 Use Case Name: SearchUnborrowedEquipment  
 Participating Actors: Borrower  
 Goal: View search results of all equipment not currently being borrowed based on the search completed in SearchEquipmentKeywords  
