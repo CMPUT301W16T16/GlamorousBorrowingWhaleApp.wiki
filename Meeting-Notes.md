@@ -38,3 +38,10 @@ Minutes:
 3  
 4  
 5  
+
+Who's doing what:
+Andrew - storyboard
+Martina - tests
+Laura - UI mockup
+Adam - glossary, licence
+Erin - use case revision
