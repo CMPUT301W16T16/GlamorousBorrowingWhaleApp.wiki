@@ -11,8 +11,7 @@ Test cases can be found in ApplicationTest.java in the app source files
 ***
 
 **2. User Interface Mockup and Storyboard:**
-
-UI mockup & Storyboard can be found on page: _0.5 Diagrams (UI mockup and Storyboard)_
+See page "0.5 Diagrams (UI mockup and Storyboard)"
 
 ***
 
