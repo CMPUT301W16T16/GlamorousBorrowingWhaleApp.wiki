@@ -99,7 +99,7 @@ Precondition:
 Postcondition:  
 Basic Flow: 1. System displays a user profile complete with username and contact information (email address, phone etc) in a popup (user exits this page by pressing anywhere outside the popup)  
 
-**Searching**
+**Searching**  
 *US 04.01.01 - As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.*
 Use Case Name: SearchEquipmentKeywords  
 Participating Actors: Borrower   
@@ -120,8 +120,8 @@ Precondition: Borrower has entered keywords
 Postcondition: All relevant equipment is displayed  
 Basic Flow: 1. System displays any equipment with any of the search terms from the saved file  
 
-**Bidding**
-*US 05.01.01 - As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).*
+**Bidding**  
+*US 05.01.01 - As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).*  
 Use Case Name: Bid  
 Participating Actors: Borrower  
 Goal: Bid for a piece of equipment with a monetary value (in dollars/hr) and number of hours  
@@ -132,7 +132,7 @@ Basic Flow: 1. System prompts Borrower to enter an amount of money and time for 
 	2. Borrower enters a bid amount and presses "Bid"  
 	3. System saves bid in file and adds the item to the list of things being bid on by the Borrower  
 
-*US 05.02.01 - As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.*
+*US 05.02.01 - As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.*  
 Use Case Name: ViewMyBids  
 Participating Actors: Borrower  
 Goal: Borrower can view the list of things they have bid on  
@@ -141,7 +141,7 @@ Precondition:
 Postcondition: All the Borrowers current bids are displayed  
 Basic Flow: 1. System displays a list of all items (with descriptions, owner usernames and bid prices) the Borrower has a bid on  
 
-*US 05.03.01 - As an owner, I want to be notified of a bid.*
+*US 05.03.01 - As an owner, I want to be notified of a bid.*  
 Use Case Name: NidNotification  
 Participating Actors: Owner  
 Goal: Notify the owner of some equipment when one of their items is bid on  
@@ -153,7 +153,7 @@ Basic Flow: 1. System changes colour of "My Stuff" button on homepage and
             3. System takes Owner to "Incoming Bids" page where the new bid has been highlighted
             4. Once the user has clicked on the new bid and gone to its page, all buttons are unhighlighted ("My Stuff" and the bid on the Incoming Bids page) 
 
-*US 05.04.01 - As an owner, I want to view a list of my things with bids.*
+*US 05.04.01 - As an owner, I want to view a list of my things with bids.*  
 Use Case Name: ViewBidsOnMyEquipmentList  
 Participating Actors: Owner  
 Goal: Any owner can view a list of pieces of equipment that have been bid on  
@@ -162,7 +162,7 @@ Precondition:
 Postcondition: Owner knows which of their items have been bid on  
 Basic Flow: 1. System displays Owner’s items that have been bid on in a ListView (based on some boolean value hasBid)
 
-*US 05.05.01 - As an owner, I want to view the bids on one of my things.*
+*US 05.05.01 - As an owner, I want to view the bids on one of my things.*  
 Use Case Name: ViewBidsOnMyEquipment  
 Participating Actors: Owner  
 Goal: View the bid on a specific item (bidders username, price, time etc)  
@@ -171,7 +171,7 @@ Precondition:
 Postcondition: Owner knows the information of a particular bid  
 Basic Flow: 1. System displays the bid selected with the item, price and bidders username along with an green check mark button to accept and red x button to decline  
 
-*US 05.06.01 - As an owner I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined).*
+*US 05.06.01 - As an owner I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined).*  
 Use Case Name: AcceptBid  
 Participating Actors: Owner  
 Goal: Accept a user’s bid on a piece of equipment  
@@ -182,7 +182,7 @@ Basic Flow: 1. System sets the item to borrowed
 	2. System notifies bidder that the bid has been accepted  
 	3. System returns Owner to their ViewBidsOnMyEquipmentList page  
 
-*US 05.07.01 - As an owner, I want to decline a bid on one of my things.*
+*US 05.07.01 - As an owner, I want to decline a bid on one of my things.*  
 Use Case Name: DeclineBid  
 Participating Actors: Owner  
 Goal: Decline a user's bid on a piece of equipment  
@@ -193,8 +193,8 @@ Basic Flow: 1. System sets the item to available
 	2. System notifies bidder that the bid has been declined  
 	3. System returns Owner to their ViewBidsOnMyEquipmentList page  
 
-**Borrowing**
-*US 06.01.01 - As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.*
+**Borrowing**  
+*US 06.01.01 - As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.*  
 Use Case Name: ViewBorrowingIn  
 Participating Actors: Borrower  
 Goal: View a list of things that the borrower is borrowing, each with a description and owners username  
@@ -203,7 +203,7 @@ Precondition:
 Postcondition: Borrower knows what things they’re borrowing  
 Basic Flow: 1. System displays a list of things listed as borrowing with the Borrowers username listed as the borrower  
 
-*US 06.02.01 - As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.*
+*US 06.02.01 - As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.*  
 Use Case Name: ViewBorrowingOut  
 Participating Actors: Owner  
 Goal: View a list of owners equipment that is being borrowed, each with a description and borrowers username  
@@ -214,7 +214,7 @@ Basic Flow: 1. Owner swipes left from the "My Items" page to a "My Borrowed Item
             2. System displays a list of all items currently being borrowed from the Owner  
 
 **Returning**  
-*US 07.01.01 - As an owner, I want to set a borrowed thing to be available when it is returned.*
+*US 07.01.01 - As an owner, I want to set a borrowed thing to be available when it is returned.*  
 Use Case Name: SetAvailable  
 Participating Actors: Owner  
 Goal: Set a borrowed piece of equipment to available when it is returned  
@@ -227,7 +227,7 @@ Basic Flow: 1. Owner selects some equipment on the ViewBorrowingOut page
 	4. System sets boolean value isAvailable to True 
 	5. System returns Owner to ViewOwnersBorrows page  
 
-**Offline Behaviour**
+**Offline Behaviour**  
 *US 08.01.01 - As an owner, I want to define new things while offline, and push the additions once I get connectivity.*  
 Use Case Name: DefineEquipmentOffline  
 Participating Actors: Owner  
