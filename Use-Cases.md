@@ -6,9 +6,9 @@ Goal: Owner adds equipment to the list of their equipment, accompanied with a cl
 Trigger: Owner chooses the Add button  
 Precondition: Owner knows the information about the equipment they’re going to add  
 Postcondition: On success, a new piece of equipment is added to Owner's inventory  
-Basic Flow: 1. System prompts Owner to fill in information about the equipment they’re adding (sport, item, status, and the item description)
-	2. Owner fills in information
-	3. Owner presses “Save” button
+Basic Flow: 1. System prompts Owner to fill in information about the equipment they’re adding (sport, item, status, and the item description)  
+	2. Owner fills in information  
+	3. Owner presses “Save” button  
 	4. System returns Owner to their ViewOwnedEquipment page with the new piece of equipment added to the list of Owner's equipment  
 
 *US 01.02.01 - As an owner, I want to view a list of all my things, and their descriptions and statuses.*  
