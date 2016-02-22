@@ -5,3 +5,5 @@ Use Cases (with hyperlinks and diagram): see page ["0.7 Use Cases"](https://gith
 Release Plan (with names and addressing TA feedback): see page ["0.8 Release Plan"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.8-Release-Plan)  
 
 **2.Object-Oriented Analysis and Design:**
+UML Class Diagram: see page ["0.5 Diagrams (UI mockup and Storyboard)"]
+https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.5-Diagrams-(UI-Mockup,-Storyboard,-Class-UML)
