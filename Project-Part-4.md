@@ -11,4 +11,4 @@ UML: see page ["0.9 UML Class Diagram"](https://github.com/CMPUT301W16T16/Glamor
 **6. Release Planning:**  
 Release Plan (with updates according to what we've done this project part and what has been pushed/added to Part 5): see page ["0.8 Release Plan"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.8-Release-Plan)  
 **7. Reuse Statement:**  
-Reuse Statement: see page ["0.10 Reuse Statement"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.10-Reuse-Statement)
+Reuse Statement: see page ["0.3 Reuse Statement"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.3-Reuse-Statement)
