@@ -4,7 +4,7 @@ UML (updated after discussion with TA in lab, new classes and functions from thi
 ***
 
 **2. Code Base of Prototype:**  
-Code (~halfway done): see page ["code"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp) and APK  
+Code (~halfway done): see page ["code"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp) and [APK](https://drive.google.com/folderview?id=0B5zbMGOURYIscWVyeFptVGd2WXc&usp=sharing)
 
 ***
 
