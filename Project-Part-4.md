@@ -24,7 +24,7 @@ UML: see page ["0.9 UML Class Diagram"](https://github.com/CMPUT301W16T16/Glamor
 ***
 
 **6. Release Planning:**  
-Release Plan (with updates according to what we've done this project part and what has been pushed/added to Part 5): see page ["0.8 Release Plan"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.8-Release-Plan)  
+Release Plan (with updates according to what we've done this project part and what has been pushed/added to Part 5): see Google Sheet [Release Plan](https://docs.google.com/spreadsheets/d/1WTL0KFWjzx4BFJ4mtS5Gx-kVklkS6yjTHmShBFKFFo8/edit)  
 
 ***
 
