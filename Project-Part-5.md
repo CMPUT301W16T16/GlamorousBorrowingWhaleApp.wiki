@@ -1,41 +1,41 @@
-**1. Addressing Feedback**  
+**1. Addressing Feedback:**  
 
 ***
 
-**2. Code Base of Prototype**  
+**2. Code Base of Prototype:**  
 
 ***
 
-**3. Tangible Demo**  
+**3. Tangible Demo:**  
 
 ***
 
-**4. Code Documentation**  
+**4. Code Documentation:**  
 
 ***
 
-**5. Test Cases**  
+**5. Test Cases:**  
 
 ***
 
-**6.  Requirements Specification (and New Requirements)**  
+**6.  Requirements Specification (and New Requirements):**  
 
 ***
 
-**7. OOD**  
+**7. OOD:**  
 
 ***
 
-**8. Release Planning**  
+**8. Release Planning:**  
 
 ***
 
-**9. Reuse Statement**  
+**9. Reuse Statement:**  
 
 ***
 
-**10. Tool Practices**  
+**10. Tool Practices:**  
 
 ***
 
-**11. Video Demo**  
+**11. Video Demo:**  
