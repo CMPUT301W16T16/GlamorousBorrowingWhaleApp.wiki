@@ -1,5 +1,5 @@
 **1. Addressing Feedback:**  
-UML (updated after discussion with TA in lab, new classes and functions from this project part): see page ["0.9 UML Class Diagram"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.9-UML-Class-Diagram)  
+UML (updated after discussion with TA in lab, new classes and functions from this project part): see page ["0.8 UML Class Diagram"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.8-UML-Class-Diagram)  
 
 ***
 
@@ -19,7 +19,7 @@ Tests: see page ["tests"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWh
 ***
 
 **5. Object-Oriented Design:**  
-UML: see page ["0.9 UML Class Diagram"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.9-UML-Class-Diagram)  
+UML: see page ["0.8 UML Class Diagram"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.8-UML-Class-Diagram)  
 
 ***
 
