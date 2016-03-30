@@ -18,7 +18,7 @@ See page "0.5 Diagrams (UI mockup and Storyboard)"
 
 **3. Release Planning:**
 
-See page "Release Plan"   
+See Google Sheet: [Release Plan](https://docs.google.com/spreadsheets/d/1WTL0KFWjzx4BFJ4mtS5Gx-kVklkS6yjTHmShBFKFFo8/edit)   
 
 ***
 
