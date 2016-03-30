@@ -24,4 +24,4 @@ See Google Sheet: [Release Plan](https://docs.google.com/spreadsheets/d/1WTL0KFW
 
 **4. Glossary and Information Sources:**
 
-See page "Glossary and Information Sources"  
+See page: ["0.6 Glossary and Information Sources"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.6-Glossary-and-Information-Sources) 
