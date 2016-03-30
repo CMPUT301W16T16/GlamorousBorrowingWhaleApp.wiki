@@ -5,14 +5,14 @@ Requirements
 
 **1. Requirements Specification:**
 
-Use cases: see page "0.7 Use Cases"   
+Use cases: see page ["0.7 Use Cases"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.7-Use-Cases)   
 Test cases can be found in ApplicationTest.java in the app source files
 
 ***
 
 **2. User Interface Mockup and Storyboard:**
 
-See page "0.5 Diagrams (UI mockup and Storyboard)"
+See page ["0.5 Diagrams (UI mockup and Storyboard)"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.5-Diagrams-(UI-Mockup,-Storyboard))"0.5 Diagrams (UI mockup and Storyboard)"
 
 ***
 
