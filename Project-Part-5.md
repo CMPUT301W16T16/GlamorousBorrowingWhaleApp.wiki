@@ -36,7 +36,7 @@
 ***
 
 **7. Object-Oriented Design:**  
-*UML:* see page [0.8 UML Class Diagram](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.8-UML-Class-Diagram)  
+*UML:* see page ["0.8 UML Class Diagram"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/0.8-UML-Class-Diagram)  
 
 ***
 
