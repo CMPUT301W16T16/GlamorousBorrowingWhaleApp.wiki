@@ -22,7 +22,7 @@
 ***
 
 **4. Code Documentation:**  
-*Javadoc* (description of classes, objects and major functions): see page ["JavaDoc"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/tree/master/doc/JavaDoc)  
+*Javadoc* (description of classes, objects and major functions): see webpage [JavaDoc](file:///home/erin/AndroidStudioProjects/GlamorousBorrowingWhaleApp/doc/JavaDocs/ualberta/cmput301w16t16/glamorousborrowingwhaleapp/package-summary.html)  
 
 ***
 
