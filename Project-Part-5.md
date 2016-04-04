@@ -43,6 +43,7 @@
 
 **8. Release Planning:**  
 *Release Plan* (with updates according to what we've done this project part and what has been pushed/added to Part 6): see Google Sheet [Release Plan](https://docs.google.com/spreadsheets/u/1/d/1WTL0KFWjzx4BFJ4mtS5Gx-kVklkS6yjTHmShBFKFFo8/edit#gid=0)  
+*Future Plans* (for other project parts): see page ["1.0 Future"](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/wiki/1.0-Future)  
 
 ***
 
