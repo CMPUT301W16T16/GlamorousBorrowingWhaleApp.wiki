@@ -12,7 +12,7 @@
 ***
 
 **2. Code Base of Prototype:**  
-*Code* (finished according to the README): see page [README](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/blob/master/README.md) for compilation instructions and information about User Specifications omitted, [Code](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp), and APK <-- Ali said to put the APK in the /bin directory when we're done  
+*Code* (finished according to the README): see page [README](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/blob/master/README.md) for compilation instructions and information about User Specifications omitted, [Code](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp), and [APK] (https://drive.google.com/open?id=0B5zbMGOURYIseVdJbHBZN20yOXc)
 
 ***
 
