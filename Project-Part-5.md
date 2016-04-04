@@ -17,6 +17,7 @@
 ***
 
 **3. Tangible Demo:**  
+*Tangible Demo* (completed as best we could): compile according to instructions in [README](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/blob/master/README.md)  
 
 ***
 
@@ -51,7 +52,9 @@
 ***
 
 **10. Tool Practices:**  
+*Tool Practices:* see page [Graphs](https://github.com/CMPUT301W16T16/GlamorousBorrowingWhaleApp/graphs/contributors)
 
 ***
 
 **11. Video Demo:**  
+*Video Demo:* see page []
